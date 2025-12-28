@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1 id="title">Developer Feedback Survey</h1>
+  <p id="description">We'd love your feedback! Please fill out this short survey to help us improve.</p>
+
+  <form id="survey-form">
+    <!-- Name -->
+    <label id="name-label" for="name">Name:</label>
+    <input id="name" type="text" placeholder="Enter your name" required>
+
+    <!-- Email -->
+    <label id="email-label" for="email">Email:</label>
+    <input id="email" type="email" placeholder="Enter your email" required>
+
+    <!-- Number -->
+    <label id="number-label" for="number">Age:</label>
+    <input id="number" type="number" placeholder="Enter your age" min="10" max="100">
+
+    <!-- Dropdown -->
+    <label for="dropdown">What best describes you?</label>
+    <select id="dropdown">
+      <option value="student">Student</option>
+      <option value="developer">Developer</option>
+      <option value="other">Other</option>
+    </select>
+
+    <!-- Radio buttons -->
+    <p>Would you recommend us?</p>
+    <label><input type="radio" name="recommend" value="yes"> Yes</label>
+    <label><input type="radio" name="recommend" value="no"> No</label>
+
+    <!-- Checkboxes -->
+    <p>What topics interest you? (Select all that apply)</p>
+    <label><input type="checkbox" value="html"> HTML</label>
+    <label><input type="checkbox" value="css"> CSS</label>
+    <label><input type="checkbox" value="javascript"> JavaScript</label>
+
+    <!-- Textarea -->
+    <label for="comments">Additional Comments:</label>
+    <textarea id="comments" placeholder="Write here..."></textarea>
+
+    <!-- Submit -->
+    <button id="submit" type="submit">Submit</button>
+  </form>
+
+</body>
+</html>
